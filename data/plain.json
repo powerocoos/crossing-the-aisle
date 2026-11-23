@@ -4,19 +4,19 @@
   "t": "Proposes an amendment to the U.S. Constitution that would fix the size of the Supreme Court at nine justices: one Chief Justice and eight Associate Justices."
  },
  "119-hjres-139": {
-  "ok": false,
+  "ok": true,
   "t": "Proposes a constitutional amendment that would bar total federal spending in a year from exceeding the average federal revenue of the three prior years, adjusted for population and inflation. Debt payments and borrowed money are not counted. Congress could go over the limit with a two-thirds roll call vote in each chamber, or by roll call vote in a year when war has been declared. New taxes or tax rate increases would also need a two-thirds vote in each chamber. The rules would start in the fifth year after the amendment is ratified."
  },
  "119-hjres-140": {
-  "ok": false,
+  "ok": true,
   "t": "Cancels a Bureau of Land Management order that closed about 225,504 acres of national forest in Cook, Lake and Saint Louis Counties, Minnesota, to mineral and geothermal leasing for 20 years starting in 2023. The order was meant to protect the Rainy River Watershed and the Boundary Waters Canoe Area Wilderness, among other areas. Canceling it opens the land to leasing for mineral and geothermal exploration and development."
  },
  "119-hjres-210": {
-  "ok": false,
+  "ok": true,
   "t": "Cancels the Environmental Protection Agency's approval of a California rule on emissions from ocean-going ships while they are docked at port. The rule extended emission-reduction requirements for ships' auxiliary engines to more categories of vessels. The Clean Air Act lets the EPA approve California's own standards for engines like these."
  },
  "119-hjres-213": {
-  "ok": false,
+  "ok": true,
   "t": "Cancels the Environmental Protection Agency's partial approval of California's updated rules for commercial harbor craft, such as commercial fishing boats. The California rules set new emission standards and deadlines by vessel type and engine age, and cover more kinds of vessels. The Clean Air Act lets the EPA approve California's own standards for engines like these."
  },
  "119-hr-1013": {
@@ -24,11 +24,11 @@
   "t": "Lets retirement plans for public school, charity and church employees (called 403(b) plans) put money into pooled investment funds run by banks or trust companies, and into insurance company investment accounts. These plans are not allowed to use those options today."
  },
  "119-hr-1041": {
-  "ok": false,
+  "ok": true,
   "t": "Bars the Department of Veterans Affairs from sending a veteran's or beneficiary's personal information to the national firearm background check system just because someone has been appointed to manage their VA benefits. The exception is when a court or other judicial authority has ordered or found that the person is a danger to themselves or others."
  },
  "119-hr-1118": {
-  "ok": false,
+  "ok": true,
   "t": "Lets the General Services Administration judge contracts and orders under its multiple award schedules on \"best value,\" which allows non-cost factors to count, instead of only lowest overall cost, when it decides that serves the government's interest. These schedules are a simplified way for federal agencies to buy commercial products and services."
  },
  "119-hr-1181": {
@@ -44,11 +44,11 @@
   "t": "Tells the Department of Homeland Security to grant Haiti \"temporary protected status\" for 18 months starting August 3, 2025. That status lets eligible Haitians in the U.S. work legally, protects them from being detained over their immigration status, and protects them from being removed while they hold it."
  },
  "119-hr-1958": {
-  "ok": false,
+  "ok": true,
   "t": "Makes certain public-benefits fraud grounds for barring a non-citizen from entering the U.S. or for deporting them, and makes them ineligible for relief from removal, including relief for people in danger of torture. It applies to people convicted of, or who admit to, offenses such as fraud involving SNAP (food assistance) or Social Security benefits, fraud involving federally funded programs, and making fraudulent identification documents."
  },
  "119-hr-1993": {
-  "ok": false,
+  "ok": true,
   "t": "Directs the Treasury Department to make and sell coins marking the 25th anniversary of the September 11, 2001 attacks and the National September 11 Memorial and Museum. Each coin's sale would include a surcharge paid to the Memorial and Museum for operations and upkeep. If coin issuance goes over certain yearly limits, no surcharge is added."
  },
  "119-hr-2102": {
@@ -60,7 +60,7 @@
   "t": "Renews through fiscal year 2029 an Environmental Protection Agency program that gives grants, rebates and loans for replacing old diesel engines or adding pollution controls to them."
  },
  "119-hr-2189": {
-  "ok": false,
+  "ok": true,
   "t": "Removes \"less-than-lethal projectile devices,\" such as certain TASERs, from regulation under the Gun Control Act. The bill defines these as devices that fire projectiles no faster than 500 feet per second, are designed not to cause death or serious injury, and cannot readily be changed to fire regular ammunition. It also gives the Bureau of Alcohol, Tobacco, Firearms and Explosives 90 days to decide whether a device qualifies when asked."
  },
  "119-hr-2262": {
@@ -68,15 +68,15 @@
   "t": "Changes the federal wage and hours law so that optional training outside an employee's normal working hours does not count as paid working time. This applies even if the employer offers the training, as long as skipping it does not hurt the employee's working conditions and the employee does no work for the employer during it."
  },
  "119-hr-261": {
-  "ok": false,
+  "ok": true,
   "t": "Bars the Department of Commerce from enforcing permit requirements on work involving undersea fiber optic cables in national marine sanctuaries when a state or federal agency has already issued a license, lease or permit for that work. This covers installing, operating, maintaining, repairing and recovering the cables. It also lets Commerce ask the National Oceanic and Atmospheric Administration to coordinate with other agencies on actions likely to harm sanctuary resources."
  },
  "119-hr-2616": {
-  "ok": false,
+  "ok": true,
   "t": "Requires public elementary schools, and schools with only grades 5 through 8, to get a parent's consent before changing a student's gender marker, pronouns or preferred name on school forms, or before changing the student's sex-based accommodations such as locker rooms or bathrooms. Schools would need to follow this to keep certain federal education funding."
  },
  "119-hr-2860": {
-  "ok": false,
+  "ok": true,
   "t": "Renews for seven years the Northwest Straits Marine Conservation Initiative and its advisory commission, which work to protect and restore waters, habitats and species in the Strait of Juan de Fuca and Puget Sound, from the Canadian border to the south end of Snohomish County, Washington. The commission supports local marine committees, develops conservation recommendations and serves as a public forum."
  },
  "119-hr-2965": {
@@ -84,7 +84,7 @@
   "t": "Requires the Small Business Administration's yearly \"small business regulatory budget\" to be no more than zero. That budget is the cost a federal rule places on small businesses, whether from a new rule or from changing or repealing an old one."
  },
  "119-hr-3106": {
-  "ok": false,
+  "ok": true,
   "t": "Requires the Department of Homeland Security to run an exercise to prepare for a terrorist attack during extreme cold, such as a polar vortex. The scenario must involve an attack that causes knock-on effects on critical infrastructure and test how public and private groups can work together. Within 60 days after the exercise, DHS must send Congress a report on its findings, plans to use the lessons, and any laws it proposes."
  },
  "119-hr-3276": {
@@ -100,11 +100,11 @@
   "t": "Narrows which waters the Clean Water Act covers by excluding five things from the definition of \"navigable waters\": waste treatment systems, streams and ditches that flow only after rain, former wetlands now used as cropland, groundwater, and anything else the Army Corps of Engineers decides to exclude."
  },
  "119-hr-4219": {
-  "ok": false,
+  "ok": true,
   "t": "Writes into law the Invasive Species Strike Team program of the National Wildlife Refuge System, run by the Fish and Wildlife Service. The program has teams in each region that work with public and private partners on invasive species. The agency would report to Congress on the program's work and progress against invasive species that are a major concern for the environment, human health or the economy."
  },
  "119-hr-4544": {
-  "ok": false,
+  "ok": true,
   "t": "Requires federal financial regulators to review and simplify the process for starting a new bank or credit union, to collect information from other agencies where they can instead of asking applicants, and to review how new institutions raise capital while protecting investors. If an applicant asks, regulators must assign a caseworker and list similar institutions willing to act as mentors. Each regulator must also make a plan to help interested parties understand the process."
  },
  "119-hr-4638": {
@@ -112,15 +112,15 @@
   "t": "Makes a non-citizen who is convicted of, or admits to, harming an animal used in law enforcement (such as a police dog) ineligible to enter the U.S. and subject to deportation."
  },
  "119-hr-4646": {
-  "ok": false,
+  "ok": true,
   "t": "Extends whistleblower protection to employees of any Department of Housing and Urban Development contractor or grant recipient, including those whose contracts or grants were signed before 2013. Current law protects these employees from being fired, demoted or otherwise punished for reporting misconduct to Congress or other officials, but only for contracts and grants signed or changed after the law took effect in 2013."
  },
  "119-hr-4690": {
-  "ok": false,
+  "ok": true,
   "t": "Repeals energy-efficiency standards for new federal buildings and major renovations that would phase out fossil fuel use by fiscal year 2030. The Department of Energy would handle the standards as if the phase-out had never taken effect until it issues revised ones. Green-building certification systems also could not deny federal buildings certification solely because of their fossil fuel use."
  },
  "119-hr-4758": {
-  "ok": false,
+  "ok": true,
   "t": "Repeals three Department of Energy programs: rebates for electric home upgrades in low- and moderate-income households, grants to train contractors in home energy efficiency, and help for states and localities to adopt building energy codes. It also cancels any of that rebate and building-code money not yet committed. The contractor-training money was already canceled by a 2025 law."
  },
  "119-hr-5362": {
@@ -128,7 +128,7 @@
   "t": "Names the Department of Veterans Affairs clinic in Marietta, Georgia, the Colonel Michael H. Boyce Department of Veterans Affairs Multispecialty Clinic."
  },
  "119-hr-556": {
-  "ok": false,
+  "ok": true,
   "t": "Bars the Fish and Wildlife Service, the Bureau of Land Management and the Forest Service from banning or regulating lead ammunition or fishing tackle on federal land and water. Exceptions cover certain existing rules, and cases where the agency finds, from field data, that a wildlife decline at that location is mainly caused by lead and the state approves the rules."
  },
  "119-hr-5763": {
@@ -140,7 +140,7 @@
   "t": "Requires Small Business Development Centers to help small businesses evaluate artificial intelligence, including by sharing best practices and guidance on using AI to plan for unexpected events."
  },
  "119-hr-6260": {
-  "ok": false,
+  "ok": true,
   "t": "Changes federal law so that groups that pay bail or bond for defendants, such as charitable bail funds, count as being in the \"business of insurance.\" As a result, they would be covered by the federal crimes related to insurance fraud, state licensing requirements and state insurance regulation. The change applies to criminal bail bonds and federal immigration bail bonds."
  },
  "119-hr-6398": {
@@ -156,11 +156,11 @@
   "t": "Lets states use money from the Temporary Assistance for Needy Families (TANF) program on pregnancy centers that support protecting the life of the mother and the unborn child. Those centers must also offer help to parents and families, such as relationship counseling, pregnancy and prenatal education, pregnancy tests, diapers, baby clothes and other material support."
  },
  "119-hr-7128": {
-  "ok": false,
+  "ok": true,
   "t": "Renews the Terrorism Risk Insurance Program through 2034. The program covers part of private insurers' losses from terrorism on property and casualty insurance. Starting in 2029, the bill raises the amount of insurance losses needed for the program to apply. It also writes into law Treasury Department public notice requirements for deciding whether an event counts as an act of terrorism."
  },
  "119-hr-7401": {
-  "ok": false,
+  "ok": true,
   "t": "Requires Small Business Administration employees who help start, review or approve SBA loans to certify in writing, before taking part, that they have no conflict of interest in the loan, that they will disclose any that arises later, and that they understand the conflict-of-interest rules. The SBA must write regulations to carry this out."
  },
  "119-hr-7567": {
@@ -168,27 +168,27 @@
   "t": "The farm bill. It renews and changes Department of Agriculture programs through 2031, covering crop support payments, conservation, food assistance, farm loans, rural development, crop insurance, research, forestry, and foreign ownership of U.S. farmland."
  },
  "119-hr-7618": {
-  "ok": false,
+  "ok": true,
   "t": "Extends through fiscal year 2036 three National Park Service grant programs that help preserve U.S. battlefields, now authorized through fiscal year 2028. The grants cover buying battlefield land, modernizing how the battlefields are explained to visitors, and restoring them. It also requires studies of sites tied to the French and Indian War (1754 to 1763) and the Mexican-American War (1846 to 1848) for possible preservation."
  },
  "119-hr-7726": {
-  "ok": false,
+  "ok": true,
   "t": "Requires the federal Administration for Children and Families to penalize a state that substantially fails to follow the rules of the Child Care and Development Block Grant, including by cutting off the state's funds from the program. The program helps low-income working families pay for child care. Today the agency is allowed, but not required, to take these steps."
  },
  "119-hr-8823": {
-  "ok": false,
+  "ok": true,
   "t": "Explicitly lets the Department of Labor suspend payments in the federal workers' compensation program to health care providers convicted of fraud involving that program, a similar state program or a federal health benefit program such as Medicare. Labor could suspend payments for services and supplies, and certain initial expenses paid by an employing agency, and must write regulations to carry this out."
  },
  "119-hr-8897": {
-  "ok": false,
+  "ok": true,
   "t": "Directs the Transportation Security Administration to run a pilot program of different security screening lanes and methods for travelers with children 12 and under, to make air travel easier for families. The pilot must run at no fewer than five airports, with priority for airports with many travelers with children."
  },
  "119-hr-915": {
-  "ok": false,
+  "ok": true,
   "t": "Lets the Small Business Administration's main loan program, called 7(a), finance business software and cloud computing services, including payroll, human resources, sales and billing, accounting, inventory tracking and tools that use artificial intelligence. The 7(a) program provides loan guarantees to lenders who finance small businesses that cannot otherwise get reasonable credit terms."
  },
  "119-hr-9238": {
-  "ok": false,
+  "ok": true,
   "t": "Extends Title VII of the Foreign Intelligence Surveillance Act until July 2, 2026. Title VII covers surveillance aimed at targets outside the United States, including Section 702, which allows collecting communications of non-U.S. persons believed to be abroad. Information about Americans can be collected incidentally and later searched in certain circumstances."
  },
  "119-hr-9436": {
@@ -220,7 +220,7 @@
   "t": "Renews through fiscal year 2028 the board that runs the Congressional Award Program, which recognizes young people for service, initiative and achievement. The renewal counts as if it took effect October 1, 2023. The bill also drops the rule that the program's medals be made of gold-plated or rhodium-plated bronze, or bronze."
  },
  "119-s-307": {
-  "ok": false,
+  "ok": true,
   "t": "Requires the Department of Justice to set national standards to prevent and punish sexual harassment and sexual assault of Bureau of Prisons staff by people in prison. It also requires the Bureau of Prisons to carry out all the recommendations in the Justice Department Inspector General's report on how the Bureau handles these incidents."
  },
  "119-s-32": {
@@ -228,7 +228,7 @@
   "t": "Adds two places where federal courts must hold sessions: College Station, Texas (Southern District of Texas) and El Centro, California (Southern District of California)."
  },
  "119-s-4465": {
-  "ok": false,
+  "ok": true,
   "t": "Extends Title VII of the Foreign Intelligence Surveillance Act until June 12, 2026. Title VII covers surveillance aimed at targets outside the United States, including Section 702, which allows collecting communications of non-U.S. persons believed to be abroad. Information about Americans can be collected incidentally and later searched in certain circumstances."
  },
  "119-sjres-77": {
