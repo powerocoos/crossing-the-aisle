@@ -4,7 +4,7 @@
   "t": "Proposes an amendment to the U.S. Constitution that would fix the size of the Supreme Court at nine justices: one Chief Justice and eight Associate Justices."
  },
  "119-hjres-106": {
-  "ok": false,
+  "ok": true,
   "t": "Cancels a Bureau of Land Management plan, issued on November 12, 2024, for managing public land in Alaska's Central Yukon area. The plan changed the earlier one, including by designating 21 areas of critical environmental concern or research natural areas covering about 3,611,000 acres."
  },
  "119-hjres-139": {
@@ -24,7 +24,7 @@
   "t": "Cancels the Environmental Protection Agency's partial approval of California's updated rules for commercial harbor craft, such as commercial fishing boats. The California rules set new emission standards and deadlines by vessel type and engine age, and cover more kinds of vessels. The Clean Air Act lets the EPA approve California's own standards for engines like these."
  },
  "119-hr-1005": {
-  "ok": false,
+  "ok": true,
   "t": "Bars public elementary and secondary schools that receive federal education funds from accepting money from, or signing contracts with, the Chinese government, the Chinese Communist Party, or anyone acting for them. It also requires schools to tell the Department of Education about funding from or contracts with any foreign source."
  },
  "119-hr-1013": {
@@ -52,11 +52,11 @@
   "t": "Tells the Department of Homeland Security to grant Haiti \"temporary protected status\" for 18 months starting August 3, 2025. That status lets eligible Haitians in the U.S. work legally, protects them from being detained over their immigration status, and protects them from being removed while they hold it."
  },
  "119-hr-1709": {
-  "ok": false,
+  "ok": true,
   "t": "Requires the National Telecommunications and Information Administration to study and report on the cybersecurity of mobile phone networks and how vulnerable these networks and devices are to hacking and surveillance by adversaries. The report must assess how far providers have fixed known weaknesses, how well they follow best practices, and how common and effective encryption and authentication methods are."
  },
  "119-hr-1949": {
-  "ok": false,
+  "ok": true,
   "t": "Repeals limits on importing and exporting natural gas under the Natural Gas Act, including the Department of Energy's approval requirements and related rules for free trade agreement countries. It also gives the Federal Energy Regulatory Commission sole power to approve or deny export or import facilities such as liquefied natural gas terminals. The commission would have to treat exporting or importing natural gas as in the public interest."
  },
  "119-hr-1958": {
@@ -84,11 +84,11 @@
   "t": "Changes the federal wage and hours law so that optional training outside an employee's normal working hours does not count as paid working time. This applies even if the employer offers the training, as long as skipping it does not hurt the employee's working conditions and the employee does no work for the employer during it."
  },
  "119-hr-2493": {
-  "ok": false,
+  "ok": true,
   "t": "Renews through fiscal year 2030 federal grants for rural health care, run by the Health Resources and Services Administration. The grants pay to expand health services in rural areas, build networks of local health organizations, and improve care at small rural providers. For the first two kinds, the agency must make sure the money meets the needs of underserved groups and involves them in planning."
  },
  "119-hr-2550": {
-  "ok": false,
+  "ok": true,
   "t": "Cancels the March 27, 2025 executive order that excluded certain federal agencies and agency units from the law that lets federal employees take part in collective bargaining. It also says union contracts in place as of March 26, 2025 stay fully in force for the length of the agreement."
  },
  "119-hr-261": {
@@ -100,7 +100,7 @@
   "t": "Requires public elementary schools, and schools with only grades 5 through 8, to get a parent's consent before changing a student's gender marker, pronouns or preferred name on school forms, or before changing the student's sex-based accommodations such as locker rooms or bathrooms. Schools would need to follow this to keep certain federal education funding."
  },
  "119-hr-2721": {
-  "ok": false,
+  "ok": true,
   "t": "Requires the Department of Veterans Affairs to run a two-year pilot program that provides a headstone or burial marker, on request, for veterans who died on or before November 1, 1990 and were released under conditions other than dishonorable. Today that benefit is limited to veterans who died after that date. The VA must also update its National Cemetery Administration website with the eligibility rules."
  },
  "119-hr-2860": {
@@ -116,7 +116,7 @@
   "t": "Requires the Department of Homeland Security to run an exercise to prepare for a terrorist attack during extreme cold, such as a polar vortex. The scenario must involve an attack that causes knock-on effects on critical infrastructure and test how public and private groups can work together. Within 60 days after the exercise, DHS must send Congress a report on its findings, plans to use the lessons, and any laws it proposes."
  },
  "119-hr-3109": {
-  "ok": false,
+  "ok": true,
   "t": "Requires the Department of Energy to direct the National Petroleum Council to publish a report on U.S. petrochemical refineries. It covers how they contribute to energy security, chances to expand them and risks to them, government actions that have reduced their capacity, and recommendations to increase it."
  },
  "119-hr-3276": {
@@ -124,7 +124,7 @@
   "t": "Writes into law the Urban Bird Treaty Program of the U.S. Fish and Wildlife Service, which works with cities and towns to protect birds that live in or migrate through urban areas. It includes grants, through the National Fish and Wildlife Foundation, to government agencies, community groups and universities."
  },
  "119-hr-3351": {
-  "ok": false,
+  "ok": true,
   "t": "Excludes certain actions of the Securities and Exchange Commission's Office of the Advocate for Small Business Capital Formation from the Paperwork Reduction Act, which sets procedures agencies must follow when collecting information from the public. Some requirements still apply. For example, the office must tell people why the information is being collected."
  },
  "119-hr-3383": {
@@ -132,19 +132,19 @@
   "t": "Lets closed-end funds (investment funds with a fixed number of shares traded on an exchange) put more of their money into private investment funds. It bars the Securities and Exchange Commission from limiting the sale or listing of these funds' shares, and it covers certain business development companies too."
  },
  "119-hr-3400": {
-  "ok": false,
+  "ok": true,
   "t": "Lets the Department of Veterans Affairs assign a Veterans Health Administration physician to travel for up to one year to give care to veterans at VA facilities in American Samoa, Guam, the Northern Mariana Islands, Puerto Rico, the U.S. Virgin Islands and other U.S. territories. These doctors must coordinate with non-VA providers when needed, and the VA must give them a relocation or retention bonus."
  },
  "119-hr-3422": {
-  "ok": false,
+  "ok": true,
   "t": "Expands the work of the Securities and Exchange Commission's Office of the Advocate for Small Business Capital Formation. The office must provide educational resources and hold or join events about ways to raise money for small businesses that are underrepresented, in rural areas, or hit by natural disasters. It must also meet every year with state securities regulators about working together."
  },
  "119-hr-3424": {
-  "ok": false,
+  "ok": true,
   "t": "Directs the General Services Administration to work with federal agencies on sharing space in buildings the government leases. It must identify tenants' concerns, develop criteria to expand space sharing, find how special-use space can help, and set measurable goals with tenants. GSA must brief Congress on how this is going within six months after the bill becomes law."
  },
  "119-hr-3638": {
-  "ok": false,
+  "ok": true,
   "t": "Requires the Department of Energy to regularly study the supply chain for making and delivering electricity and report to Congress. The reports cover trends and weak points in the supply of parts, barriers to processing critical materials in the U.S., policies that discourage investment, new problems that arise, and recommendations. The first report is due within one year of the bill becoming law."
  },
  "119-hr-3898": {
@@ -152,11 +152,11 @@
   "t": "Narrows which waters the Clean Water Act covers by excluding five things from the definition of \"navigable waters\": waste treatment systems, streams and ditches that flow only after rain, former wetlands now used as cropland, groundwater, and anything else the Army Corps of Engineers decides to exclude."
  },
  "119-hr-3937": {
-  "ok": false,
+  "ok": true,
   "t": "Requires the Forest Service to sell about 14 acres of federal land, including mineral rights, in the Chequamegon-Nicolet National Forest in Wisconsin to Tony's Wabeno Redi-Mix, LLC, if the company makes an offer at market value. The Forest Service must appraise the land first, and the offer must come within 180 days after the appraisal is approved. The buyer pays the market value and all related costs. The Department of the Interior must also publish a review of federal permitting for stone, sand and gravel on federal land."
  },
  "119-hr-4058": {
-  "ok": false,
+  "ok": true,
   "t": "Requires the Federal Emergency Management Agency to give ongoing outreach and technical help to public entities and others applying for State Homeland Security Grant Program and Urban Area Security Initiative grants, which help protect communities from terrorist attacks. FEMA must survey grant recipients every year and report how it used their feedback. FEMA and the Government Accountability Office must also report to Congress on how the bill is carried out."
  },
  "119-hr-4219": {
@@ -164,11 +164,11 @@
   "t": "Writes into law the Invasive Species Strike Team program of the National Wildlife Refuge System, run by the Fish and Wildlife Service. The program has teams in each region that work with public and private partners on invasive species. The agency would report to Congress on the program's work and progress against invasive species that are a major concern for the environment, human health or the economy."
  },
  "119-hr-4305": {
-  "ok": false,
+  "ok": true,
   "t": "Requires the Small Business Administration's Office of Advocacy to keep running its Red Tape Hotline, which takes reports from small businesses about the burden of complying with federal rules and other agency actions. The office must report each year to the agency and to Congress on the reports it received."
  },
  "119-hr-4423": {
-  "ok": false,
+  "ok": true,
   "t": "Directs the U.S. representative at the International Bank for Reconstruction and Development, part of the World Bank, to argue and vote for continuing the pause on payments and new financing to Burma, unless the Treasury Department finds that is not in the national interest. The World Bank paused that financing after the 2021 military coup."
  },
  "119-hr-4544": {
@@ -176,7 +176,7 @@
   "t": "Requires federal financial regulators to review and simplify the process for starting a new bank or credit union, to collect information from other agencies where they can instead of asking applicants, and to review how new institutions raise capital while protecting investors. If an applicant asks, regulators must assign a caseworker and list similar institutions willing to act as mentors. Each regulator must also make a plan to help interested parties understand the process."
  },
  "119-hr-4593": {
-  "ok": false,
+  "ok": true,
   "t": "Writes into law a new definition of \"showerhead\" for federal water-efficiency rules, using the definition from the American Society of Mechanical Engineers. It requires the Department of Energy to revise its regulations to match. A 2025 executive order told the department to withdraw its own definition, and this bill gives the new definition a basis in law."
  },
  "119-hr-4638": {
@@ -196,23 +196,23 @@
   "t": "Repeals three Department of Energy programs: rebates for electric home upgrades in low- and moderate-income households, grants to train contractors in home energy efficiency, and help for states and localities to adopt building energy codes. It also cancels any of that rebate and building-code money not yet committed. The contractor-training money was already canceled by a 2025 law."
  },
  "119-hr-498": {
-  "ok": false,
+  "ok": true,
   "t": "Bars federal Medicaid payment for gender transition procedures, including surgeries, implants and hormones, for people under 18. Procedures are excepted if a parent or guardian consents and they are meant to treat early puberty, genetic disorders or chromosomal abnormalities, to reverse an earlier gender transition procedure, or to prevent imminent death or serious impairment of a major bodily function."
  },
  "119-hr-5107": {
-  "ok": false,
+  "ok": true,
   "t": "Repeals a 2022 District of Columbia law on policing, which prohibited certain neck restraints by officers, set added rules for body cameras and widened access to police disciplinary records. Any earlier laws that the DC act changed or repealed would be restored."
  },
  "119-hr-5184": {
-  "ok": false,
+  "ok": true,
   "t": "Cancels the Department of Energy's 2022 energy-efficiency standards for manufactured housing and ends the department's power to issue similar ones. The department could still give recommendations to the Department of Housing and Urban Development about changes to manufactured housing standards, but they would have to meet criteria in the bill, including being based on whether the change is cost-effective."
  },
  "119-hr-5201": {
-  "ok": false,
+  "ok": true,
   "t": "Requires the Federal Communications Commission to publish a report on how well Kari's Law is being followed. That law requires office and hotel phone systems to let people dial 9-1-1 directly, without a prefix. The report must cover how far manufacturers and vendors comply, obstacles to compliance, and recommendations for changes to FCC policy or new laws."
  },
  "119-hr-5348": {
-  "ok": false,
+  "ok": true,
   "t": "Directs the Social Security Administration to issue a new Social Security number to a child under 14 if the child's Social Security card was lost or stolen while being mailed."
  },
  "119-hr-5362": {
@@ -236,7 +236,7 @@
   "t": "Changes federal law so that groups that pay bail or bond for defendants, such as charitable bail funds, count as being in the \"business of insurance.\" As a result, they would be covered by the federal crimes related to insurance fraud, state licensing requirements and state insurance regulation. The change applies to criminal bail bonds and federal immigration bail bonds."
  },
  "119-hr-6359": {
-  "ok": false,
+  "ok": true,
   "t": "Requires colleges and universities that take part in federal student aid to give current and prospective students information about the rights and resources for pregnant students who choose to carry a baby to term. This includes a list of community and on-campus resources, information on accommodations for pregnant and parenting students, and how to file a discrimination complaint related to a student's decision to carry a baby to term."
  },
  "119-hr-6398": {
@@ -272,7 +272,7 @@
   "t": "Requires the federal Administration for Children and Families to penalize a state that substantially fails to follow the rules of the Child Care and Development Block Grant, including by cutting off the state's funds from the program. The program helps low-income working families pay for child care. Today the agency is allowed, but not required, to take these steps."
  },
  "119-hr-845": {
-  "ok": false,
+  "ok": true,
   "t": "Directs the Department of the Interior to reissue its November 3, 2020 rule removing gray wolves in the lower 48 states, other than the Mexican wolf, from the endangered and threatened species list. A federal court threw out that rule in February 2022, so wolves regained protection. The bill also says that reissuing the rule cannot be challenged in court."
  },
  "119-hr-8823": {
@@ -308,11 +308,11 @@
   "t": "Directs the Federal Communications Commission to issue an order explicitly allowing wireless emergency alerts to be sent to phones when there is a shark attack. Officials can already send these alerts for emergencies such as severe weather and missing children."
  },
  "119-s-1020": {
-  "ok": false,
+  "ok": true,
   "t": "Lets the Federal Energy Regulatory Commission extend construction start deadlines for hydropower projects licensed before March 13, 2020, when the licensee asks. The extension would be up to six more years, added to the eight years the commission can already allow, in no more than three two-year steps. The commission may also reinstate certain expired licenses."
  },
  "119-s-1596": {
-  "ok": false,
+  "ok": true,
   "t": "Renames the Anahuac National Wildlife Refuge in Anahuac, Texas, as the Jocelyn Nungaray National Wildlife Refuge."
  },
  "119-s-2393": {
@@ -336,7 +336,7 @@
   "t": "Adds two places where federal courts must hold sessions: College Station, Texas (Southern District of Texas) and El Centro, California (Southern District of California)."
  },
  "119-s-356": {
-  "ok": false,
+  "ok": true,
   "t": "Renews and changes the Secure Rural Schools program, which makes payments to states and counties that contain federal land. It extends the payments through fiscal year 2026 and provides payments for fiscal years 2024 and 2025. It also extends to 2028 counties' authority to start projects with the money, including projects proposed by resource advisory committees."
  },
  "119-s-4465": {
@@ -348,11 +348,11 @@
   "t": "Ends the national emergency that President Trump declared on February 1, 2025, which was the basis for an extra 25% tariff on most imports from Canada (and an extra 10% on Canadian energy)."
  },
  "119-sjres-80": {
-  "ok": false,
+  "ok": true,
   "t": "Cancels a 2022 Bureau of Land Management plan for the National Petroleum Reserve in Alaska, a roughly 23-million-acre area on the North Slope. The 2022 plan closed about 48% of the reserve to oil and gas leasing to protect wildlife and subsistence uses. Canceling it reopens those areas to leasing and returns to the 2020 plan."
  },
  "119-sjres-81": {
-  "ok": false,
+  "ok": true,
   "t": "Ends the national emergency President Trump declared on July 30, 2025, which was the basis for an extra 40% tariff on certain imports from Brazil. The order exempted some products, including civil aircraft and parts, wood pulp, precious metals, energy products and fertilizers."
  },
  "119-sjres-88": {
