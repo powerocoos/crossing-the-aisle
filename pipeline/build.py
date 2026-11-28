@@ -26,6 +26,9 @@ def pct(part, whole):
 def load():
     members = read_json(os.path.join(DATA, "members.json"), [])
     bills = read_json(os.path.join(DATA, "bills.json"), {})
+    for b in bills.values():  # official summaries sometimes start with the leftover tail of the title, e.g. "of 2025 This bill"
+        if b.get("sum"):
+            b["sum"] = re.sub(r"^of \d{4}\s+", "", b["sum"])
     votes = [read_json(os.path.join(VOTES_DIR, f)) for f in sorted(os.listdir(VOTES_DIR)) if f.endswith(".json")]
     return members, bills, votes
 
