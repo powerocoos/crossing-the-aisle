@@ -173,11 +173,11 @@
   "ph": "202-224-4524",
   "s": "MD",
   "vot": 1,
-  "web": "https://www.alsobrooks.senate.gov"
+  "web": "https://alsobrooks.senate.gov"
  },
  {
   "c": "s",
-  "cur": 1,
+  "cur": 0,
   "d": null,
   "first": "Alan",
   "g": "R",
@@ -3600,20 +3600,20 @@
   "web": "https://hayes.house.gov"
  },
  {
-  "c": "h",
+  "c": "s",
   "cur": 1,
-  "d": 1,
+  "d": null,
   "first": "Kevin",
   "g": "R",
   "id": "H001082",
   "l": "Hern",
-  "lis": null,
+  "lis": "S442",
   "n": "Kevin Hern",
   "p": "R",
-  "ph": "202-225-2211",
+  "ph": "202-224-4721",
   "s": "OK",
   "vot": 1,
-  "web": "https://hern.house.gov"
+  "web": "https://www.hern.senate.gov"
  },
  {
   "c": "h",
@@ -4365,7 +4365,7 @@
   "ph": "202-224-4623",
   "s": "LA",
   "vot": 1,
-  "web": "https://www.kennedy.senate.gov/public"
+  "web": "https://www.kennedy.senate.gov"
  },
  {
   "c": "s",
@@ -5981,7 +5981,7 @@
   "ph": "202-224-6324",
   "s": "PA",
   "vot": 1,
-  "web": "https://www.mccormick.senate.gov"
+  "web": "https://mccormick.senate.gov"
  },
  {
   "c": "s",
@@ -8222,6 +8222,22 @@
   "s": "CA",
   "vot": 1,
   "web": "https://tran.house.gov"
+ },
+ {
+  "c": "h",
+  "cur": 1,
+  "d": 1,
+  "first": "Mark",
+  "g": "R",
+  "id": "T000493",
+  "l": "Tedford",
+  "lis": null,
+  "n": "Kevin Hern",
+  "p": "R",
+  "ph": "202-225-2211",
+  "s": "OK",
+  "vot": 1,
+  "web": null
  },
  {
   "c": "h",
