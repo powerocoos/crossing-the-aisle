@@ -44,6 +44,7 @@ var main=document.getElementById('main'),tabsEl=document.getElementById('tabs');
 document.getElementById('asof').textContent=fdate(D.meta.latest);
 
 function drawTabs(){tabsEl.innerHTML=TABS.map(function(t){return '<button data-go="'+t[0]+'"'+(state.tab===t[0]?' aria-current="page"':'')+'>'+t[1]+'</button>'}).join('')}
+function aka(v){var b=v.b&&D.bills[v.b];return b&&b.note?b.note.aka:''}
 function kindOk(v,k){return k==='all'||(k==='fp'&&v.fp)||(k==='b'&&v.k==='b')||(k==='n'&&v.k==='n')}
 function xOk(v,x){return !x||(x==='D'&&v.xD>0)||(x==='R'&&v.xR>0)||(x==='pl'&&v.pl)||(x==='bi'&&v.mD&&v.mD===v.mR)}
 function opt(v,cur,label){return '<option value="'+v+'"'+(cur===v?' selected':'')+'>'+label+'</option>'}
@@ -57,7 +58,7 @@ function paged(items,render){var n=Math.min(items.length,state.lim);var h='<p cl
   if(items.length>n)h+='<button class="more" data-more="1">Show 40 more</button>';return h}
 
 function viewVotes(){
-  var items=D.votes.filter(function(v){return(!state.vCh||v.c===state.vCh)&&kindOk(v,state.vKind)&&xOk(v,state.vX)&&match(state.vQ,v.t+' '+(v.lab||'')+' '+v.q)});
+  var items=D.votes.filter(function(v){return(!state.vCh||v.c===state.vCh)&&kindOk(v,state.vKind)&&xOk(v,state.vX)&&match(state.vQ,v.t+' '+(v.lab||'')+' '+v.q+' '+aka(v))});
   return '<h2>Recent votes</h2><p class="lede">Every roll call, newest first, with how each party split.</p>'+
    '<div class="filters"><input type="search" id="vQ" placeholder="Search bills and votes" aria-label="Search votes" value="'+esc(state.vQ)+'">'+kindSelect('vKind',state.vKind)+xSelect('vX',state.vX)+seg('vCh',state.vCh,[['','Both'],['h','House'],['s','Senate']])+'</div>'+
    '<div id="res">'+paged(items,function(v){return voteRow(v)})+'</div>'}
@@ -156,7 +157,7 @@ function viewBill(key){var b=D.bills[key];if(!b)return '<div class="panel">Bill 
    '<h3>Roll calls on this measure ('+b.votes.length+')</h3><div class="list">'+b.votes.map(function(v){return voteRow(v)}).join('')+'</div>'}
 function viewMember(id){var m=mById[id];if(!m)return '<div class="panel">Member not found.</div>';
   var o=OTHER[m.g];
-  var rec=D.votes.filter(function(v){var ch=posOf(v,m);if(ch==='.')return false;if(state.rBrk&&!isCross(v,ch,m.g))return false;return kindOk(v,state.rKind)&&match(state.rQ,v.t+' '+(v.lab||'')+' '+v.q)});
+  var rec=D.votes.filter(function(v){var ch=posOf(v,m);if(ch==='.')return false;if(state.rBrk&&!isCross(v,ch,m.g))return false;return kindOk(v,state.rKind)&&match(state.rQ,v.t+' '+(v.lab||'')+' '+v.q+' '+aka(v))});
   var h='<h2>'+esc(m.n)+'</h2><p class="lede">'+esc(seat(m))+' · '+(m.p==='I'?'Independent, caucuses with '+PN[m.g]:P1[m.g])+(m.cur?'':' · no longer serving')+'</p>'+
    '<div class="tiles"><div class="tile brk"><div class="num">'+(m.x||0)+'</div><div class="lab">times sided with '+PN[o]+', of '+(m.pl||0).toLocaleString()+' split votes</div></div>'+
    '<div class="tile"><div class="num">'+(m.w!=null?m.w+'%':'n/a')+'</div><div class="lab">voted with most '+PN[m.g]+'</div></div>'+
