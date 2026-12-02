@@ -78,6 +78,11 @@ check("plain-language entries belong to known bills", not bad, bad[:3])
 shown = {k for k, b in data["bills"].items() if b.get("plain")}
 check("only approved plain-language summaries are published", shown == {k for k, v in plain.items() if v.get("ok") and k in data["bills"]})
 
+notes = read_json(os.path.join(DATA, "bill_notes.json"), {})
+shown = {k for k, b in data["bills"].items() if b.get("note")}
+check("only approved bill notes are published", shown == {k for k, v in notes.items() if v.get("ok") and k in data["bills"]})
+check("bill notes belong to known bills", all(k in read_json(os.path.join(DATA, "bills.json"), {}) for k in notes))
+
 if failures:
     print("%d check(s) failed" % len(failures))
     sys.exit(1)

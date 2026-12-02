@@ -120,13 +120,15 @@ def build(members, bills, votes):
             "w": pct(st["pm"] - st["ag"], st["pm"]),
             "ag": st["ag"], "pm": st["pm"], "x": st["x"], "pl": st["pl"],
         })
+    notes = read_json(os.path.join(DATA, "bill_notes.json"), {})  # editor notes, published only when "ok": true
     plain = read_json(os.path.join(DATA, "plain.json"), {})  # only entries a person approved ("ok": true) are published
     used_bills = {v["b"] for v in out_votes if v["b"]}
     latest = max((v["dt"] for v in out_votes), default=None)
     data = {
         "meta": {"latest": latest, "votes": len(out_votes), "built": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")},
         "members": out_members, "hm": order["h"], "sm": order["s"], "votes": out_votes,
-        "bills": {k: dict(b, **({"plain": plain[k]["t"]} if plain.get(k, {}).get("ok") and plain[k].get("t") else {}))
+        "bills": {k: dict(b, **({"plain": plain[k]["t"]} if plain.get(k, {}).get("ok") and plain[k].get("t") else {}),
+                          **({"note": {x: notes[k][x] for x in ("aka", "t", "u", "ul")}} if notes.get(k, {}).get("ok") else {}))
                   for k, b in bills.items() if k in used_bills},
     }
     return data, unknown
@@ -301,6 +303,10 @@ def render_pages(data):
         title = "%s · %s" % (clip("%s: %s" % (b["lab"], b.get("t") or ""), 80), NAME)
         desc = clip(b.get("sum") or "", 150) if b.get("sum") else "Every recorded House and Senate vote on %s, with how each party and each member voted." % b["lab"]
         body = ["<p>%s</p>" % esc(b["lab"]), "<h2>%s</h2>" % esc(b.get("t") or b["lab"])]
+        if b.get("note"):
+            n = b["note"]
+            desc = clip("Also known as the %s. %s" % (n["aka"], desc), 155)
+            body.append("<h3>Also known as</h3><p>%s</p><p>%s</p><p><a href=\"%s\">%s</a></p>" % (esc(n["aka"]), esc(n["t"]), esc(n["u"]), esc(n["ul"])))
         if b.get("plain"):
             body.append("<h3>In plain language</h3><p>%s</p><p><small>%s</small></p>" % (esc(b["plain"]), esc(PLAIN_NOTE)))
         if b.get("sum"):

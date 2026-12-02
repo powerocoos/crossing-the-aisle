@@ -64,7 +64,7 @@ function viewVotes(){
 function billRow(b){var v=b.votes[0];
   return '<button class="row" data-go="bill-'+b.key+'"><div class="meta"><span>'+esc(b.lab)+'</span><span>'+b.votes.length+' roll call'+(b.votes.length===1?'':'s')+'</span>'+(v?'<span>Latest '+fdate(v.dt)+'</span>':'')+'</div><div class="ttl">'+esc(b.t||b.lab)+'</div>'+(v?'<div class="sub">'+chName(v.c)+': '+esc(v.q)+' · '+esc(v.res)+'</div>':'')+'</button>'}
 function viewBills(){
-  var items=billList.filter(function(b){return match(state.bQ,(b.t||'')+' '+b.lab+' '+b.lab.replace(/[. ]/g,''))});
+  var items=billList.filter(function(b){return match(state.bQ,(b.t||'')+' '+b.lab+' '+b.lab.replace(/[. ]/g,'')+' '+(b.note?b.note.aka:''))});
   return '<h2>Bills</h2><p class="lede">Bills and resolutions that reached a recorded vote. Open one to see every roll call on it.</p>'+
    '<div class="filters"><input type="search" id="bQ" placeholder="Search by title or number, like H.R. 2102" aria-label="Search bills" value="'+esc(state.bQ)+'"></div>'+
    '<div id="res">'+paged(items,billRow)+'</div>'}
@@ -149,6 +149,7 @@ function viewVote(id){var v=vById[id];if(!v)return '<div class="panel">Vote not 
   return h}
 function viewBill(key){var b=D.bills[key];if(!b)return '<div class="panel">Bill not found.</div>';
   return '<div class="meta" style="color:var(--muted);font-size:13px;margin-bottom:4px">'+esc(b.lab)+(b.intro?' · introduced '+fdate(b.intro):'')+'</div><h2>'+esc(b.t||b.lab)+'</h2>'+
+   (b.note?'<div class="panel plain"><div class="plainh">Also known as</div><p><strong>'+esc(b.note.aka)+'</strong></p><p>'+esc(b.note.t)+'</p><p class="note"><a href="'+esc(b.note.u)+'" target="_blank" rel="noopener">'+esc(b.note.ul)+'</a></p></div>':'')+
    (b.plain?'<div class="panel plain"><div class="plainh">In plain language</div><p>'+esc(b.plain)+'</p><p class="note">Written with AI assistance as a simplification of the official summary below. It may leave out details.</p></div>':'')+
    (b.sum?(b.plain?'<h3>Official summary</h3>':'')+'<p class="lede" style="color:var(--ink)">'+esc(b.sum)+'</p>':'')+
    '<div class="kv">'+(b.url?'<a href="'+esc(b.url)+'" target="_blank" rel="noopener">Full text and status on Congress.gov</a>':'')+'</div>'+
