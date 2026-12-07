@@ -358,5 +358,125 @@
  "119-sjres-88": {
   "ok": true,
   "t": "Ends the national emergency that President Trump declared on April 2, 2025, which was the basis for a 10% tariff on most imports and extra duties on certain trading partners."
+ },
+ "119-hr-8800": {
+  "ok": false,
+  "t": "The yearly defense policy bill for fiscal year 2027. It authorizes Department of Defense programs and military construction, plus the national security programs of the Energy Department. It sets troop levels, military pay and health care policy, rules for buying weapons and equipment, and policy on cybersecurity and artificial intelligence."
+ },
+ "119-hr-3838": {
+  "ok": false,
+  "t": "The yearly defense policy bill for fiscal year 2026. It authorizes Department of Defense programs and military construction, plus the national security programs of the Energy Department and the Maritime Administration. It also changes how the Pentagon buys weapons and equipment, with the aim of getting them to the armed forces faster."
+ },
+ "119-hr-4": {
+  "ok": false,
+  "t": "Cancels money Congress had already approved but that had not yet been spent, which the President asked to take back in special messages. It covers funds for the State Department, the U.S. Agency for International Development, several independent agencies, and the Corporation for Public Broadcasting, including contributions to international organizations and peacekeeping and some global health programs."
+ },
+ "119-sjres-55": {
+  "ok": false,
+  "t": "Cancels a National Highway Traffic Safety Administration rule published January 17, 2025, that set federal safety standards for hydrogen-fueled vehicles. The rule covers how the fuel system must perform in normal use and after crashes, and how the compressed hydrogen storage tank must resist leaks and bursting."
+ },
+ "119-hr-4016": {
+  "ok": false,
+  "t": "Provides fiscal year 2026 funding for the Department of Defense's military activities, including military personnel, operations and maintenance, purchasing equipment, research and development, and the Defense Health Program. Military construction and Army Corps of Engineers civil works are funded in other bills."
+ },
+ "119-hr-3944": {
+  "ok": false,
+  "t": "Provides fiscal year 2026 funding through three of the twelve regular spending bills combined into one: Military Construction and Veterans Affairs; Agriculture, Rural Development and the Food and Drug Administration; and the Legislative Branch, which funds Congress."
+ },
+ "119-s-2882": {
+  "ok": false,
+  "t": "A stopgap spending bill, called a continuing resolution, that funds most federal agencies at last year's levels through the earlier of October 31, 2025 or passage of regular spending bills, preventing a government shutdown on October 1, 2025. It also permanently extends the expanded health insurance premium tax credit, adds funding for Medicaid and for security for federal officials, and extends several expiring programs."
+ },
+ "119-hr-6938": {
+  "ok": false,
+  "t": "Provides fiscal year 2026 funding through three of the twelve regular spending bills combined into one: Commerce, Justice and Science; Energy and Water Development; and Interior and Environment. It covers agencies including the Commerce and Justice departments and NASA."
+ },
+ "119-hr-1048": {
+  "ok": false,
+  "t": "Requires colleges and universities to report more gifts and contracts from foreign sources to the Department of Education. Gifts from countries of concern such as China or Russia must be reported at any dollar amount, and the reporting threshold for other foreign sources drops from $250,000 to $50,000."
+ },
+ "119-hr-4776": {
+  "ok": false,
+  "t": "Narrows and speeds up environmental reviews under the National Environmental Policy Act. It limits which federal actions count as major actions that trigger a review, for example by not treating an action as major just because it receives federal funds, and it exempts actions already reviewed under another comparable federal, state or tribal environmental review."
+ },
+ "119-s-5": {
+  "ok": false,
+  "t": "Requires the Department of Homeland Security to detain certain non-citizens who are in the country unlawfully, or lacked proper documents when applying for admission, if they are charged with, arrested for, convicted of, or admit to burglary, theft, larceny, shoplifting, assaulting a law enforcement officer, or a crime that causes death or serious injury. It also lets states sue the federal government over certain immigration enforcement decisions or failures."
+ },
+ "119-hr-5334": {
+  "ok": false,
+  "t": "Imposes sanctions, tariffs and other restrictions related to Russia, extends an Iran-related sanctions law, and expands the teacher expense tax deduction to cover early childhood educators. It requires sanctions on specified people such as the Russian president and certain military commanders, and requires the President to raise tariffs by up to 100% on goods from countries among the five largest buyers of Russian oil or gas that make new purchases."
+ },
+ "119-s-331": {
+  "ok": false,
+  "t": "Permanently places fentanyl-related substances, as a class, in schedule I of the Controlled Substances Act, the category for drugs with a high potential for abuse and no accepted medical use. Offenses get the same quantity thresholds and penalties as offenses involving fentanyl analogues, such as a 10-year mandatory minimum for 100 grams or more. It also creates a new, alternative registration process for certain schedule I research."
+ },
+ "119-hr-22": {
+  "ok": false,
+  "t": "Requires people to show documentary proof of U.S. citizenship when registering to vote in federal elections, and bars states from accepting or processing a registration without it. The bill lists acceptable documents, such as REAL ID-compliant identification that indicates citizenship, and requires states to set up an alternative process for people who cannot provide one."
+ },
+ "119-hr-21": {
+  "ok": false,
+  "t": "Sets care requirements for health care practitioners when a child is born alive after an abortion or attempted abortion. The practitioner must give the same degree of care as for any other child born alive at the same gestational age and make sure the child is immediately admitted to a hospital. Anyone who knows of a failure to comply must report it to law enforcement, and violations carry criminal penalties, including fines and up to five years in prison."
+ },
+ "119-hr-28": {
+  "ok": false,
+  "t": "Generally bars federally funded school athletic programs from letting people whose sex at birth was male take part in programs designated for women or girls, by making it a violation of Title IX, the law against sex discrimination in federally funded education. The bill defines sex by reproductive biology and genetics at birth."
+ },
+ "119-s-146": {
+  "ok": false,
+  "t": "Makes it a crime to publish intimate images of a person online without their consent, including computer-generated images, and requires online platforms such as social media sites to remove them promptly after being notified."
+ },
+ "119-hr-4405": {
+  "ok": false,
+  "t": "Requires the Department of Justice to publish, in a searchable and downloadable format, all unclassified records related to the investigation and prosecution of Jeffrey Epstein, including materials on Ghislaine Maxwell, flight logs and travel records, and people named in connection with the case. DOJ may withhold victims' personal information and material that would jeopardize an active federal investigation, and must report to Congress on what it released and withheld."
+ },
+ "119-hr-2988": {
+  "ok": false,
+  "t": "Requires managers of employer-sponsored retirement plans to make investment decisions based only on factors that materially affect risk or return, with limited exceptions, such as when options cannot be told apart on those factors alone. It also bars discrimination when fiduciaries select, monitor and retain the people they hire to work for the plan."
+ },
+ "119-hr-1346": {
+  "ok": false,
+  "t": "Lets gasoline blended with up to 15% ethanol (E15) be sold year-round by extending to it the summer-season waiver now given to E10 gasoline. States that were excluded from the waiver for air-pollution reasons lose that exclusion, though they can apply to be excluded again later. The bill also changes the Renewable Fuel Standard program."
+ },
+ "119-hr-9770": {
+  "ok": false,
+  "t": "A stopgap spending bill, called a continuing resolution, that funds most federal agencies at fiscal year 2026 levels through the earlier of December 4, 2026 or passage of regular spending bills, preventing a government shutdown on October 1, 2026. It makes exceptions for some programs, such as WIC, and extends several expiring programs and authorities."
+ },
+ "119-hr-7744": {
+  "ok": false,
+  "t": "Provides funding for the Department of Homeland Security for the rest of fiscal year 2026 and ends the partial DHS shutdown that began February 14, 2026, when the stopgap funding expired without a regular DHS bill in place. It funds DHS operations including Customs and Border Protection, Immigration and Customs Enforcement and the Transportation Security Administration."
+ },
+ "119-hr-8029": {
+  "ok": false,
+  "t": "Provides funding for the Department of Homeland Security for the rest of fiscal year 2026 and ends the partial DHS shutdown that began February 14, 2026, when the stopgap funding expired without a regular DHS bill in place. It funds DHS operations including Customs and Border Protection, Immigration and Customs Enforcement and the Transportation Security Administration."
+ },
+ "119-hr-1526": {
+  "ok": false,
+  "t": "Limits the power of federal district courts to issue injunctions: a court could issue one only if it applies just to the parties in the case before it."
+ },
+ "119-hr-276": {
+  "ok": false,
+  "t": "Renames the Gulf of Mexico as the Gulf of America and directs federal agencies to update their documents and maps to use the new name."
+ },
+ "119-hr-3633": {
+  "ok": false,
+  "t": "Creates a regulatory framework for digital commodities, meaning digital assets whose value relies on a blockchain. The Commodity Futures Trading Commission would generally regulate trading in them, including exchanges, brokers and dealers, with rules on trade monitoring, recordkeeping and keeping customer assets separate. To be traded on an exchange, an asset's blockchain must be mature or decentralized as the bill defines it, or its issuer must file certain reports."
+ },
+ "119-hr-4626": {
+  "ok": false,
+  "t": "Changes how the Department of Energy sets energy conservation standards for household appliances and similar consumer products. DOE would have to weigh more factors about cost and availability, and could amend or revoke a standard if it adds costs for consumers, saves little energy or water, is not technologically feasible, or would leave a product, such as gas stoves, unavailable to all consumers."
+ },
+ "119-hr-9497": {
+  "ok": false,
+  "t": "Authorizes and changes water infrastructure projects and programs of the Army Corps of Engineers, including studies and projects for ports and harbors, navigable waterways, flood and storm damage reduction, ecosystem restoration, dams, water supply and recreation sites. It also directs the Corps to set up an Office on Alternative Delivery Methods to speed up project delivery."
+ },
+ "119-hr-26": {
+  "ok": false,
+  "t": "Bars the President from declaring a moratorium on hydraulic fracturing, or fracking, unless Congress authorizes it. It also states the sense of Congress that states should keep primary authority over regulating fracking on state and private land."
+ },
+ "119-hr-3492": {
+  "ok": false,
+  "t": "Makes it a federal crime to knowingly perform, or attempt to perform, procedures or provide medications such as hormone treatments to a minor to change their body to match a sex different from their sex at birth. It has exceptions, including for treating people born with both ovarian and testicular tissue or with abnormal sex chromosome structure or hormones, and for treating harm from an earlier transition procedure. It also changes the existing federal law on female genital mutilation."
  }
 }
