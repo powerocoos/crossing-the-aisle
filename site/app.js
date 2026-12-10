@@ -45,6 +45,9 @@ document.getElementById('asof').textContent=fdate(D.meta.latest);
 
 function drawTabs(){tabsEl.innerHTML=TABS.map(function(t){return '<button data-go="'+t[0]+'"'+(state.tab===t[0]?' aria-current="page"':'')+'>'+t[1]+'</button>'}).join('')}
 function aka(v){var b=v.b&&D.bills[v.b];return b&&b.note?b.note.aka:''}
+function nrcPanel(){var a=D.nrc||[];if(!a.length)return '';
+  return '<div class="panel plain"><div class="plainh">Passed without a recorded vote</div><p class="note" style="margin:0 0 8px">Some measures pass by voice vote or unanimous consent. No individual votes are recorded for them, so they cannot appear in the lists below, which are built from official roll calls.</p>'+
+   a.map(function(x){return '<p><strong>'+esc(x.lab)+', '+esc(x.t)+'</strong> <span class="note">· '+esc(x.ch)+' · '+esc(x.how)+' · '+fdate(x.d)+'</span><br>'+esc(x.s)+'</p><p>'+esc(x.st)+' <a href="'+esc(x.u)+'" target="_blank" rel="noopener">'+esc(x.ul)+'</a></p>'}).join('')+'</div>'}
 function kindOk(v,k){return k==='all'||(k==='fp'&&v.fp)||(k==='b'&&v.k==='b')||(k==='n'&&v.k==='n')}
 function xOk(v,x){return !x||(x==='D'&&v.xD>0)||(x==='R'&&v.xR>0)||(x==='pl'&&v.pl)||(x==='bi'&&v.mD&&v.mD===v.mR)}
 function opt(v,cur,label){return '<option value="'+v+'"'+(cur===v?' selected':'')+'>'+label+'</option>'}
@@ -59,7 +62,7 @@ function paged(items,render){var n=Math.min(items.length,state.lim);var h='<p cl
 
 function viewVotes(){
   var items=D.votes.filter(function(v){return(!state.vCh||v.c===state.vCh)&&kindOk(v,state.vKind)&&xOk(v,state.vX)&&match(state.vQ,v.t+' '+(v.lab||'')+' '+v.q+' '+aka(v))});
-  return '<h2>Recent votes</h2><p class="lede">Every roll call, newest first, with how each party split.</p>'+
+  return '<h2>Recent votes</h2><p class="lede">Every roll call, newest first, with how each party split.</p>'+nrcPanel()+
    '<div class="filters"><input type="search" id="vQ" placeholder="Search bills and votes" aria-label="Search votes" value="'+esc(state.vQ)+'">'+kindSelect('vKind',state.vKind)+xSelect('vX',state.vX)+seg('vCh',state.vCh,[['','Both'],['h','House'],['s','Senate']])+'</div>'+
    '<div id="res">'+paged(items,function(v){return voteRow(v)})+'</div>'}
 function billRow(b){var v=b.votes[0];

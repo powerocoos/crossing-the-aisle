@@ -122,11 +122,14 @@ def build(members, bills, votes):
         })
     notes = read_json(os.path.join(DATA, "bill_notes.json"), {})  # editor notes, published only when "ok": true
     plain = read_json(os.path.join(DATA, "plain.json"), {})  # only entries a person approved ("ok": true) are published
+    nrc = read_json(os.path.join(DATA, "no_roll_call.json"), {})  # measures passed without a recorded vote; published only when "ok": true
     used_bills = {v["b"] for v in out_votes if v["b"]}
     latest = max((v["dt"] for v in out_votes), default=None)
     data = {
         "meta": {"latest": latest, "votes": len(out_votes), "built": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")},
         "members": out_members, "hm": order["h"], "sm": order["s"], "votes": out_votes,
+        "nrc": sorted(({x: v[x] for x in ("lab", "t", "d", "ch", "how", "s", "st", "u", "ul")} for v in nrc.values() if v.get("ok")),
+                      key=lambda x: x["d"], reverse=True),
         "bills": {k: dict(b, **({"plain": plain[k]["t"]} if plain.get(k, {}).get("ok") and plain[k].get("t") else {}),
                           **({"note": {x: notes[k][x] for x in ("aka", "t", "u", "ul")}} if notes.get(k, {}).get("ok") else {}))
                   for k, b in bills.items() if k in used_bills},
@@ -134,6 +137,8 @@ def build(members, bills, votes):
     return data, unknown
 
 
+NRC_NOTE = ("Some measures pass by voice vote or unanimous consent. No individual votes are recorded for them, "
+            "so they cannot appear in the lists on this site, which are built from official roll calls.")
 PLAIN_NOTE = "Written with AI assistance as a simplification of the official summary below. It may leave out details."
 SITE = "https://crossingtheaisle.us"
 NAME = "Crossing the Aisle"
@@ -248,7 +253,10 @@ def render_pages(data):
     yield ("/", NAME,
            "See how every Democrat and Republican in Congress voted on each bill, and who crossed the aisle to vote "
            "with the other party. Built from official House and Senate roll call records.",
-           "<h2>Recent votes</h2><ul>%s</ul>" % "".join("<li>%s</li>" % vote_link(v) for v in recent))
+           "<h2>Recent votes</h2><ul>%s</ul>" % "".join("<li>%s</li>" % vote_link(v) for v in recent) + (
+               "<h3>Passed without a recorded vote</h3><p>%s</p><ul>%s</ul>" % (esc(NRC_NOTE), "".join(
+                   "<li><strong>%s, %s.</strong> %s %s</li>" % (esc(x["lab"]), esc(x["t"]), esc(x["s"]), esc(x["st"])) for x in data["nrc"]))
+               if data["nrc"] else ""))
     bills = sorted(data["bills"].items(), key=lambda kv: by_bill[kv[0]][0]["dt"] if by_bill[kv[0]] else "", reverse=True)
     yield ("/bills/", "Bills · " + NAME,
            "Every bill and resolution of the 119th Congress that reached a recorded vote, with each roll call on it.",
