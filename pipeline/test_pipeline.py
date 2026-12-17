@@ -84,8 +84,8 @@ check("only approved bill notes are published", shown == {k for k, v in notes.it
 check("bill notes belong to known bills", all(k in read_json(os.path.join(DATA, "bills.json"), {}) for k in notes))
 
 nrc = read_json(os.path.join(DATA, "no_roll_call.json"), {})
-check("only approved no-roll-call items are published", len(data.get("nrc", [])) == sum(1 for v in nrc.values() if v.get("ok")))
-check("no-roll-call items are not also roll-call bills", all(k not in data["bills"] for k in nrc))
+check("only approved no-roll-call items are published", len(data.get("nrc", [])) == sum(1 for k, v in nrc.items() if v.get("ok") and k not in data["bills"]))
+check("no-roll-call items are not also roll-call bills", all(x["lab"] not in {b["lab"] for b in data["bills"].values()} for x in data.get("nrc", [])))
 
 if failures:
     print("%d check(s) failed" % len(failures))

@@ -128,7 +128,7 @@ def build(members, bills, votes):
     data = {
         "meta": {"latest": latest, "votes": len(out_votes), "built": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")},
         "members": out_members, "hm": order["h"], "sm": order["s"], "votes": out_votes,
-        "nrc": sorted(({x: v[x] for x in ("lab", "t", "d", "ch", "how", "s", "st", "u", "ul")} for v in nrc.values() if v.get("ok")),
+        "nrc": sorted(({x: v[x] for x in ("lab", "t", "d", "ch", "how", "s", "st", "u", "ul")} for k, v in nrc.items() if v.get("ok") and k not in used_bills),
                       key=lambda x: x["d"], reverse=True),
         "bills": {k: dict(b, **({"plain": plain[k]["t"]} if plain.get(k, {}).get("ok") and plain[k].get("t") else {}),
                           **({"note": {x: notes[k][x] for x in ("aka", "t", "u", "ul")}} if notes.get(k, {}).get("ok") else {}))
