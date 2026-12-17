@@ -81,7 +81,7 @@ check("only approved plain-language summaries are published", shown == {k for k,
 notes = read_json(os.path.join(DATA, "bill_notes.json"), {})
 shown = {k for k, b in data["bills"].items() if b.get("note")}
 check("only approved bill notes are published", shown == {k for k, v in notes.items() if v.get("ok") and k in data["bills"]})
-check("bill notes belong to known bills", all(k in read_json(os.path.join(DATA, "bills.json"), {}) for k in notes))
+check("bill notes belong to known bills", all(k in data["bills"] for k in notes))
 
 nrc = read_json(os.path.join(DATA, "no_roll_call.json"), {})
 check("only approved no-roll-call items are published", len(data.get("nrc", [])) == sum(1 for k, v in nrc.items() if v.get("ok") and k not in data["bills"]))
