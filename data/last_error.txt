@@ -1,7 +1,10 @@
-Fri Dec 18 19:53:09 UTC 2026
+Sat Dec 19 00:44:34 UTC 2026
 senate s119-2-0317 2026-12-18 A bill to provide for the reform and continuation of agricultural and 
 senate s119-2-0318 2026-12-18 Joseph Patrick Falvey, of Indiana, to be United States District Judge 
 senate s119-2-0319 2026-12-18 Joseph Patrick Falvey, of Indiana, to be United States District Judge 
+senate s119-2-0320 2026-12-18 Eric James Hamilton, of Nebraska, to be United States District Judge f
+senate s119-2-0321 2026-12-18 Eric James Hamilton, of Nebraska, to be United States District Judge f
+senate s119-2-0322 2026-12-18 Philip Lawrence Aubart, of North Carolina, to be United States Distric
 Traceback (most recent call last):
   File "/home/runner/work/crossing-the-aisle/crossing-the-aisle/pipeline/fetch.py", line 242, in <module>
     main()
@@ -11,4 +14,4 @@ Traceback (most recent call last):
                                     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
   File "/home/runner/work/crossing-the-aisle/crossing-the-aisle/pipeline/fetch.py", line 95, in fetch_senate
     raise ValueError("Senate session %d vote %d: response is not a roll call vote" % (session, n))
-ValueError: Senate session 2 vote 320: response is not a roll call vote
+ValueError: Senate session 2 vote 323: response is not a roll call vote
