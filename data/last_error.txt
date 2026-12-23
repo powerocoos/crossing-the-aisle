@@ -1,0 +1,28 @@
+Wed Dec 23 01:35:31 UTC 2026
+fetch: 0 votes added or corrected, 0 summaries added, 558 people on the roster
+SUMMARIES: key accepted, 75 bills checked (0 added)
+ok   parse house_2025_roll010.xml
+ok   parse senate_119_1_00001.xml
+ok   parse senate_119_1_00015_tie_break.xml
+ok   speaker election has no yea/nay positions
+ok   every position belongs to someone on the roster
+ok   vote ids are unique
+ok   position strings match the roster length
+ok   member positions add up to the official totals
+ok   known vote: H.R. 2102 passed the House 392-18
+ok   member statistics are ordered sensibly
+ok   both parties present
+ok   one page per vote, bill and member
+ok   every page has a title and description
+ok   ZIP list is large enough
+ok   every current voting House seat is reachable from some ZIP code
+FAIL every ZIP code district has a current House member (vacancies allowed up to 5) [('CA', 34), ('CO', 4), ('DC', 0), ('FL', 20), ('PR', 0), ('TX', 23)]
+ok   known ZIP codes (single-district places)
+ok   a split ZIP code lists several districts
+ok   plain-language entries belong to known bills
+ok   only approved plain-language summaries are published
+ok   only approved bill notes are published
+ok   bill notes belong to known bills
+ok   only approved no-roll-call items are published
+ok   no-roll-call items are not also roll-call bills
+1 check(s) failed
