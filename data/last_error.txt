@@ -1,28 +1,30 @@
-Thu Dec 24 19:03:31 UTC 2026
-fetch: 0 votes added or corrected, 1 summaries added, 558 people on the roster
-SUMMARIES: key accepted, 75 bills checked (1 added)
-ok   parse house_2025_roll010.xml
-ok   parse senate_119_1_00001.xml
-ok   parse senate_119_1_00015_tie_break.xml
-ok   speaker election has no yea/nay positions
-ok   every position belongs to someone on the roster
-ok   vote ids are unique
-ok   position strings match the roster length
-ok   member positions add up to the official totals
-ok   known vote: H.R. 2102 passed the House 392-18
-ok   member statistics are ordered sensibly
-ok   both parties present
-ok   one page per vote, bill and member
-ok   every page has a title and description
-ok   ZIP list is large enough
-ok   every current voting House seat is reachable from some ZIP code
-FAIL every ZIP code district has a current House member (vacancies allowed up to 5) [('CA', 34), ('CO', 4), ('DC', 0), ('FL', 20), ('PR', 0), ('TX', 23)]
-ok   known ZIP codes (single-district places)
-ok   a split ZIP code lists several districts
-ok   plain-language entries belong to known bills
-ok   only approved plain-language summaries are published
-ok   only approved bill notes are published
-ok   bill notes belong to known bills
-ok   only approved no-roll-call items are published
-ok   no-roll-call items are not also roll-call bills
-1 check(s) failed
+Fri Dec 25 01:30:34 UTC 2026
+Traceback (most recent call last):
+  File "/home/runner/work/crossing-the-aisle/crossing-the-aisle/pipeline/fetch.py", line 242, in <module>
+    main()
+    ~~~~^^
+  File "/home/runner/work/crossing-the-aisle/crossing-the-aisle/pipeline/fetch.py", line 227, in main
+    changed = fetch_house(people) + fetch_senate(people, lis_map)
+                                    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crossing-the-aisle/crossing-the-aisle/pipeline/fetch.py", line 84, in fetch_senate
+    status, body = http_get(SENATE_MENU.format(c=CONGRESS, s=session))
+                   ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crossing-the-aisle/crossing-the-aisle/pipeline/common.py", line 90, in http_get
+    with urllib.request.urlopen(req, timeout=30) as resp:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 493, in open
+    response = meth(req, response)
+  File "/usr/lib/python3.14/urllib/request.py", line 602, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/usr/lib/python3.14/urllib/request.py", line 531, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain
+    result = func(*args)
+  File "/usr/lib/python3.14/urllib/request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 403: Forbidden
